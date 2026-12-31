@@ -31,7 +31,7 @@ This project was completed as part of my introductory Excel learning, following 
 VBA macros were also added during the learning process; however, they are currently not operational due to macro security restrictions. The dashboard and analysis are presented as an Excel learning project.
 
 ## Files
-- `Sales_Performance_Analysis.xlsx` – Excel workbook
+- `Sales_Performance_Analysis.xlsm` – Excel workbook
 - `dashboard.png` – Dashboard preview
 
 ## Dashboard Preview
