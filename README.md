@@ -39,6 +39,6 @@ VBA macros were also added during the learning process; however, they are curren
 ![Sales Performance Dashboard](dashboard.png)
 
 ## Acknowledgement
-The original learning material and dataset were sourced from: [Insert tutorial/source name and link].
+The original learning material and dataset were sourced from: https://youtu.be/XbyiTh-6k9Q?si=grC3vw39N-Tt8E0R
 
 This project is for educational and portfolio-learning purposes.
