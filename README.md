@@ -32,7 +32,7 @@ VBA macros were also added during the learning process; however, they are curren
 
 ## Files
 - `Sales_Performance_Analysis.xlsx` – Excel workbook
-- `screenshots/dashboard.png` – Dashboard preview
+- `dashboard.png` – Dashboard preview
 
 ## Acknowledgement
 The original learning material and dataset were sourced from: [Insert tutorial/source name and link].
