@@ -34,6 +34,10 @@ VBA macros were also added during the learning process; however, they are curren
 - `Sales_Performance_Analysis.xlsx` – Excel workbook
 - `dashboard.png` – Dashboard preview
 
+## Dashboard Preview
+
+![Sales Performance Dashboard](dashboard.png)
+
 ## Acknowledgement
 The original learning material and dataset were sourced from: [Insert tutorial/source name and link].
 
